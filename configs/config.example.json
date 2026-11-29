@@ -1,0 +1,6 @@
+{
+  "server_ip": "YOUR_SERVER_IP",
+  "port": 443,
+  "uuid": "YOUR-UUID-HERE",
+  "protocol": "vless"
+}
